@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>NoPépin, plus de clients pour les artisans</title>
+<meta name="description" content="NoPépin crée vos vidéos publicitaires, diffuse vos campagnes et vous apporte des appels de nouveaux clients.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2450DA">
+<meta property="og:title" content="NoPépin, plus de clients pour les artisans"><meta property="og:description" content="NoPépin crée vos vidéos publicitaires, diffuse vos campagnes et vous apporte des appels de nouveaux clients.">
+<link rel="icon" href="img/favicon-nopepin.png"><link rel="apple-touch-icon" href="img/favicon-nopepin.png">
+<link rel="stylesheet" href="css/nopepin.css">
+</head>
+<body>
+<header class="entete"><div class="boite"><a href="#haut" aria-label="NoPépin"><img src="img/logo-nopepin-blanc.png" alt="NoPépin" width="1640" height="330"></a><nav aria-label="Sections"><a href="#apports">Ce que nous faisons</a><a href="#methode">Notre méthode</a></nav><a class="btn citron rdv" target="_blank" rel="noopener">Prendre rendez-vous</a></div></header>
+<main id="haut">
+<section class="bleu" style="padding-top:clamp(36px,5vw,72px)"><div class="boite duo"><div><h1>Votre métier, c’est le chantier. Le nôtre, c’est vos prochains clients.</h1>
+<p class="chapo">NoPépin crée vos contenus publicitaires, les diffuse auprès des particuliers de votre secteur et vous apporte des appels de personnes qui ont besoin de vous.</p>
+<div class="boutons"><a class="btn citron rdv" target="_blank" rel="noopener"><i data-i="agenda"></i>Prendre rendez-vous</a><a class="btn contour" id="plaq" target="_blank" rel="noopener" hidden><i data-i="document"></i>Voir la plaquette</a></div><p class="note" id="rdv-note" style="margin-top:14px"></p></div>
+<div class="carte" id="contact"><h2 style="font-size:1.6rem;line-height:1.15">On vous rappelle ?</h2>
+<form id="form-contact" novalidate><div class="champs">
+<div class="champ"><label for="d-prenom">Votre prénom</label><input id="d-prenom" name="prenom" required maxlength="80" autocomplete="given-name"></div>
+<div class="champ"><label for="d-ent">Votre entreprise</label><input id="d-ent" name="entreprise" required maxlength="120" autocomplete="organization"></div>
+<div class="champ"><label for="d-metier">Votre métier</label><select id="d-metier" name="metier" required data-vide="Choisissez votre métier."><option value="">Choisir</option></select></div>
+<div class="champ"><label for="d-tel">Votre téléphone</label><input id="d-tel" name="telephone" type="tel" inputmode="tel" required autocomplete="tel"></div>
+<div class="champ large"><label for="d-email">E-mail (facultatif)</label><input id="d-email" name="email" type="email" maxlength="160" autocomplete="email"></div>
+<div class="champ large"><label for="d-msg">Votre besoin (facultatif)</label><textarea id="d-msg" name="message" rows="2" maxlength="1000"></textarea></div>
+<div class="champ large"><label for="d-parrain">Qui vous recommande NoPépin ? (facultatif)</label><input id="d-parrain" name="parrain" maxlength="160" autocomplete="off"></div>
+<div class="piege" aria-hidden="true"><label>Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label></div>
+<div class="champ large case"><label><input type="checkbox" name="consentement" required data-vide="Cochez cette case pour que nous puissions vous rappeler."><span>J’accepte que NoPépin me contacte au sujet de ma demande. <a href="confidentialite.html">Confidentialité</a></span></label></div></div>
+<p class="erreur" id="contact-erreur" role="alert"></p><button type="submit" class="btn plein" style="width:100%;margin-top:18px">Être rappelé</button></form>
+<div class="confirme" id="contact-ok" tabindex="-1" role="status" hidden></div><p class="note" id="transparence" style="margin-top:14px" hidden>Si vous devenez client, l’artisan qui vous recommande peut recevoir un budget publicitaire offert par NoPépin. Cela ne change rien à vos conditions.</p></div></div></section>
+
+<section id="apports"><div class="boite"><h2>Ce que NoPépin prend en charge</h2><ul class="apports">
+<li><i data-i="video"></i><h3>Vos vidéos publicitaires</h3><p>Nous tournons des contenus qui montrent votre vrai travail, sur vos chantiers.</p></li>
+<li><i data-i="pub"></i><h3>Vos campagnes</h3><p>Nous les mettons en ligne, choisissons les zones et les publics, et ajustons au fil des résultats.</p></li>
+<li><i data-i="telephone"></i><h3>Vos appels</h3><p>Les particuliers intéressés vous contactent. Vous répondez, vous intervenez, vous facturez.</p></li>
+<li><i data-i="graphique"></i><h3>Votre bilan</h3><p>Budget dépensé, appels, clients, chiffre d’affaires : vous savez ce que la publicité vous rapporte.</p></li></ul></div></section>
+
+<section class="blanc" id="methode"><div class="boite"><h2>Notre méthode, du premier échange aux premiers clients</h2><ol class="etapes">
+<li><span class="n">01</span><h3>On fait le point</h3><p>Votre métier, votre secteur, vos chantiers les plus rentables et vos disponibilités.</p></li>
+<li><span class="n">02</span><h3>On tourne</h3><p>Des vidéos courtes et concrètes, pensées pour les réseaux sociaux.</p></li>
+<li><span class="n">03</span><h3>On diffuse</h3><p>Les publicités sont lancées avec le budget que vous avez décidé.</p></li>
+<li><span class="n">04</span><h3>On mesure</h3><p>Nous faisons le bilan chiffré avec vous avant de décider de la suite.</p></li></ol></div></section>
+
+<section id="cas" hidden><div class="boite"><h2>Des résultats réels</h2><div class="cas-liste" id="cas-liste"></div><p class="note" style="margin-top:20px">Résultats obtenus par ces entreprises. Ils ne garantissent pas les vôtres.</p></div></section>
+
+<section class="bleu final"><div class="boite"><h2>Parlons de votre activité.</h2><p class="chapo">Un premier échange pour savoir si NoPépin peut vous aider, sans engagement.</p><div class="boutons"><a class="btn citron rdv" target="_blank" rel="noopener">Prendre rendez-vous</a><a class="btn contour" href="#contact">Être rappelé</a></div></div></section>
+</main>
+<footer class="pied"><div class="boite"><img src="img/logo-nopepin-blanc.png" alt="NoPépin" width="1640" height="330"><a href="conditions.html">Conditions du parrainage</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:nopepinfr@gmail.com">nopepinfr@gmail.com</a><a href="tel:+33629589334">06 29 58 93 34</a></div></footer>
+<script src="js/config.js"></script>
+<script src="js/icones.js"></script>
+<script src="js/calcul.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/decouvrir.js"></script>
+</body>
+</html>

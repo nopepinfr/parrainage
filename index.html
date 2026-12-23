@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>NoPépin Pro, parrainage</title>
+<meta name="description" content="Recommandez un artisan à NoPépin : 250 € de budget publicitaire offerts pour chaque artisan qui devient client.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2450DA">
+<meta property="og:title" content="NoPépin Pro, parrainage"><meta property="og:description" content="Recommandez un artisan à NoPépin : 250 € de budget publicitaire offerts pour chaque artisan qui devient client.">
+<link rel="icon" href="img/favicon-nopepin.png"><link rel="apple-touch-icon" href="img/favicon-nopepin.png">
+<link rel="stylesheet" href="css/nopepin.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="boite"><a href="#accueil" aria-label="NoPépin Pro, haut de page"><img src="img/logo-nopepin-blanc.png" alt="NoPépin" width="1640" height="330"></a>
+<nav aria-label="Sections"><a href="#simulateur">Simulateur</a><a href="#fonctionnement">Comment ça marche</a><a href="#faq">Questions</a></nav>
+<a class="btn citron" href="#recommander">Recommander</a></div></header>
+<main id="contenu">
+
+<section class="accueil bleu" id="accueil"><div class="boite"><div>
+<p class="marque">NOPÉPIN PRO — PARRAINAGE</p>
+<h1>Recommandez. Gagnez. Réinvestissez.</h1>
+<p class="chapo">Vous êtes satisfait de vos résultats avec NoPépin ? Faites-en profiter votre réseau et développez encore davantage votre activité.</p>
+<div class="boutons"><a class="btn citron" href="#simulateur">Simuler mes gains</a><a class="btn contour" href="#recommander">Recommander un artisan</a></div>
+<p class="cumul">Les récompenses se cumulent : plus vous recommandez, plus votre budget publicitaire grandit.</p></div>
+<div class="grand-pepin"><div><span class="geant">250 €</span><span class="offerts">OFFERTS</span><p>de budget publicitaire, pour chaque artisan recommandé qui devient client.</p></div></div>
+</div></section>
+
+<section class="blanc" id="options"><div class="boite"><h2>Une recommandation, un budget publicitaire offert</h2>
+<article class="option deux unique"><div><i data-i="croissance"></i><h3>Développez votre activité</h3><p>250 € de budget publicitaire supplémentaire pour générer de nouveaux appels, de nouveaux clients et davantage de chiffre d’affaires.</p></div><span class="geant" aria-hidden="true">250 €</span></article></div></section>
+
+<section id="simulateur"><div class="boite"><h2>Combien pourrait vous rapporter une simple recommandation ?</h2>
+<p class="chapo">Utilisez vos propres statistiques publicitaires pour estimer le chiffre d’affaires supplémentaire que pourrait générer votre récompense.</p>
+<div class="simu"><div class="carte">
+<div class="reglage"><div class="ligne"><span class="lab">Artisans parrainés devenus clients</span><span class="compteur"><button type="button" id="moins" aria-label="Un parrainage de moins"><i data-i="moins"></i></button><output id="nb" aria-live="polite">1</output><button type="button" id="plus" aria-label="Un parrainage de plus"><i data-i="plus"></i></button></span></div></div>
+<div class="reglage"><div class="ligne"><span class="lab">Budget publicitaire disponible<small>250 € par parrainage validé</small></span><span class="valeur" id="sim-budget">250 €</span></div></div>
+<div class="reglage"><div class="ligne"><label for="sim-cout">Coût d’un prospect<small>Coût moyen d’un appel généré par la publicité</small></label><span class="saisie"><input id="sim-cout" type="text" inputmode="decimal" autocomplete="off" value="25">€</span></div>
+<input type="range" id="cur-cout" min="1" max="100" step="1" value="25" aria-label="Coût d’un prospect, curseur"></div>
+<div class="reglage"><div class="ligne"><label for="sim-taux">Taux de conversion<small>Part des appels qui deviennent clients</small></label><span class="saisie"><input id="sim-taux" type="text" inputmode="decimal" autocomplete="off" value="60">%</span></div>
+<input type="range" id="cur-taux" min="0" max="100" step="1" value="60" aria-label="Taux de conversion, curseur"></div>
+<div class="reglage"><div class="ligne"><label for="sim-panier">Panier moyen<small>Montant moyen par client</small></label><span class="saisie"><input id="sim-panier" type="text" inputmode="decimal" autocomplete="off" value="500">€</span></div>
+<input type="range" id="cur-panier" min="50" max="5000" step="50" value="500" aria-label="Panier moyen, curseur"></div>
+<p class="note">Valeurs d’exemple : remplacez-les par les vôtres.</p><button type="button" class="lien" id="sim-reset">Rétablir les valeurs de départ</button></div>
+<div class="colonne-r"><div class="resultat"><ol class="flux">
+<li><span>Budget publicitaire offert</span><b id="r-budget"></b></li>
+<li><span>Appels estimés<small id="r-cout"></small></span><b id="r-appels"></b></li>
+<li><span>Nouveaux clients estimés<small id="r-taux"></small></span><b id="r-clients"></b></li></ol>
+<div class="ca"><span>Chiffre d’affaires supplémentaire potentiel</span><strong class="geant" id="r-ca"></strong><p>ROAS publicitaire estimé : <b id="r-roas"></b><br><span id="r-panier"></span></p></div></div><p class="phrase" id="phrase" aria-live="polite"></p></div></div>
+<div class="compare"><div><div class="barre-l"><span>Budget publicitaire offert<small>Votre récompense, réinvestie dans vos campagnes</small></span><b id="v-direct"></b></div><div class="jauge"><span class="dur" id="b-direct"></span></div></div>
+<div><div class="barre-l"><span>Chiffre d’affaires potentiel<small>Des ventes estimées, avant vos charges</small></span><b id="v-ca"></b></div><div class="jauge"><span class="pot" id="b-ca"></span></div></div></div>
+<div class="mentions"><p class="note">Le chiffre d’affaires n’est pas un bénéfice. Pour connaître votre bénéfice, retirez du chiffre d’affaires vos achats, votre main-d’œuvre, vos charges et, si votre contrat en prévoit une, la commission NoPépin.</p>
+<p class="note">Ces estimations reposent sur les paramètres renseignés et ne constituent pas une garantie de résultats.</p></div></div></section>
+
+<section class="bleu" id="reseau"><div class="boite"><h2>Votre réseau a de la valeur.</h2><p class="chapo">Votre réseau peut financer votre prochaine acquisition de clients. Touchez une carte pour l’appliquer au simulateur.</p>
+<div class="projections" id="projections"></div><p class="note" style="margin-top:22px">Projections calculées avec les paramètres du simulateur. Estimations sans garantie de résultats.</p></div></section>
+
+<section id="fonctionnement"><div class="boite"><h2>Comment ça marche ?</h2><ol class="etapes">
+<li><span class="n">01</span><h3>Recommandez</h3><p>Parlez de NoPépin à un artisan de votre réseau et mettez-nous en relation.</p></li>
+<li><span class="n">02</span><h3>On s’occupe de tout</h3><p>NoPépin contacte l’artisan, lui présente son accompagnement et prend en charge les échanges commerciaux.</p></li>
+<li><span class="n">03</span><h3>Votre parrainage est validé</h3><p>L’artisan recommandé signe et règle sa prestation.</p></li>
+<li><span class="n">04</span><h3>Profitez de votre récompense</h3><p>250 € de budget publicitaire supplémentaire sont ajoutés à vos campagnes.</p></li></ol>
+<p class="rassure">Vous n’avez rien à vendre. Une simple mise en relation suffit.</p></div></section>
+
+<section class="citronne" id="qui"><div class="boite"><h2>Vous connaissez certainement quelqu’un que nous pourrions accompagner.</h2>
+<p class="chapo">Un ami, un ancien collègue, un sous-traitant, un partenaire ou un artisan avec lequel vous travaillez régulièrement.</p><div class="metiers" id="metiers"></div></div></section>
+
+<section id="recommander"><div class="boite"><h2>Recommander en quelques secondes</h2>
+<div class="partage"><div>
+<div class="carte"><h3>Envoyez-lui un message</h3><p>Choisissez votre contact, le message est déjà écrit.</p>
+<label for="message" style="display:block;font-weight:600;margin-top:20px">Votre message, à modifier si vous voulez</label><textarea class="bulle" id="message" rows="8"></textarea>
+<a class="btn citron" id="wa" target="_blank" rel="noopener" style="width:100%"><i data-i="message"></i>Partager sur WhatsApp</a>
+<button type="button" class="btn contour" id="copier" style="width:100%;margin-top:10px"><i data-i="copier"></i>Copier le message</button>
+<a class="lien" href="decouvrir.html" style="display:inline-block;margin-top:6px">Voir la page de présentation NoPépin</a></div></div>
+<div class="carte" id="mise-en-relation"><h3>Ou donnez-nous son contact</h3><p>Avec son accord, nous l’appelons de votre part. Votre recommandation nous arrive par WhatsApp.</p>
+<form id="form-reco" novalidate><div class="champs">
+<div class="champ large"><label for="f-parrain">Quel artisan recommande ? (votre nom et votre entreprise)</label><input id="f-parrain" name="parrain" required maxlength="160" autocomplete="name" data-vide="Indiquez votre nom pour que la récompense vous revienne."></div>
+<div class="champ"><label for="f-prenom">Prénom de l’artisan recommandé</label><input id="f-prenom" name="prenom" required maxlength="80" autocomplete="off"></div>
+<div class="champ"><label for="f-ent">Nom de son entreprise</label><input id="f-ent" name="entreprise" required maxlength="120" autocomplete="off"></div>
+<div class="champ"><label for="f-metier">Corps de métier</label><select id="f-metier" name="metier" required data-vide="Choisissez un métier."><option value="">Choisir</option></select></div>
+<div class="champ"><label for="f-tel">Numéro de téléphone</label><input id="f-tel" name="telephone" type="tel" inputmode="tel" required autocomplete="off"></div>
+<div class="champ large"><label for="f-infos">Informations complémentaires (facultatif)</label><textarea id="f-infos" name="infos" rows="3" maxlength="1000"></textarea></div>
+<div class="champ large case"><label><input type="checkbox" name="consentement" required data-vide="Demandez-lui son accord avant de nous transmettre son numéro."><span>Je confirme que cet artisan a accepté d’être contacté par NoPépin. <a href="confidentialite.html">Confidentialité</a></span></label></div></div>
+<p class="erreur" id="reco-erreur" role="alert"></p>
+<button type="submit" class="btn plein" style="width:100%;margin-top:18px">Transmettre ma recommandation</button></form>
+<div class="confirme" id="reco-ok" tabindex="-1" role="status" hidden></div></div>
+<div class="carte pleine"><h3>Plaquette de présentation</h3><div id="plaq-ok" hidden><p>À joindre à votre message si votre contact veut en savoir plus.</p><div class="boutons" style="margin-top:18px"><a class="btn contour" id="plaq-voir" target="_blank" rel="noopener"><i data-i="voir"></i>Consulter</a><a class="btn contour" id="plaq-dl" download><i data-i="telecharger"></i>Télécharger</a><button type="button" class="btn contour" id="plaq-partage"><i data-i="partager"></i>Partager</button></div></div>
+<p id="plaq-non">La plaquette sera bientôt disponible ici. Votre message suffit pour présenter NoPépin.</p></div></div></div></section>
+
+<section class="blanc" id="faq"><div class="boite faq"><h2>Vos questions</h2><div><details><summary>Combien puis-je gagner par recommandation ?<i data-i="bas"></i></summary><p>250 € de budget publicitaire offert pour chaque artisan recommandé qui devient client. Les récompenses se cumulent : trois nouveaux clients, c’est 750 € de publicité.</p></details><details><summary>Puis-je recommander plusieurs artisans ?<i data-i="bas"></i></summary><p>Oui, autant que vous le souhaitez. Chaque nouveau client vous donne droit à une récompense.</p></details><details><summary>Comment recommander un artisan ?<i data-i="bas"></i></summary><p>Envoyez-lui le message prêt à partager, ou donnez-nous son contact avec son accord. Vous pouvez aussi simplement lui parler de nous.</p></details><details><summary>Comment NoPépin sait-il que la recommandation vient de moi ?<i data-i="bas"></i></summary><p>Demandez à votre contact de donner votre nom lors du premier échange, ou transmettez-nous vous-même ses coordonnées.</p></details><details><summary>Dois-je vendre la prestation NoPépin moi-même ?<i data-i="bas"></i></summary><p>Non. Vous faites la mise en relation, NoPépin s’occupe des échanges, du rendez-vous et de la vente.</p></details><details><summary>Quand ma récompense est-elle disponible ?<i data-i="bas"></i></summary><p>Une fois que l’artisan recommandé a signé et que son règlement est encaissé.</p></details><details><summary>Comment ma récompense est-elle utilisée ?<i data-i="bas"></i></summary><p>Elle est ajoutée au budget de vos campagnes publicitaires, pour vous apporter de nouveaux appels. Elle n’est ni versée en argent, ni déduite d’une facture.</p></details><details><summary>Comment suivre mes recommandations ?<i data-i="bas"></i></summary><p>Le plus simple est d’en parler directement avec votre contact. Vous pouvez aussi nous écrire sur WhatsApp à tout moment.</p></details><details><summary>Quels types d’artisans puis-je recommander ?<i data-i="bas"></i></summary><p>Tous les professionnels du bâtiment qui ne travaillent pas encore avec NoPépin : plombiers, électriciens, couvreurs, maçons, peintres, entreprises de rénovation…</p></details><details><summary>Que se passe-t-il si l’artisan recommandé ne devient pas client ?<i data-i="bas"></i></summary><p>Rien. Cela ne vous coûte rien et ne change rien à votre collaboration avec NoPépin.</p></details></div></div></section>
+
+<section class="bleu final" id="final"><div class="boite"><h2>Une simple recommandation peut développer votre activité.</h2><p class="chapo">Vous connaissez un artisan qui souhaite développer son chiffre d’affaires ? Faites-lui découvrir NoPépin et profitez de votre récompense.</p>
+<div class="boutons"><a class="btn citron" href="#recommander">Je recommande un artisan</a><a class="btn contour" href="#simulateur">Je simule mes gains</a></div></div></section>
+</main>
+<footer class="pied"><div class="boite"><img src="img/logo-nopepin-blanc.png" alt="NoPépin" width="1640" height="330"><a href="conditions.html">Conditions du parrainage</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:nopepinfr@gmail.com">nopepinfr@gmail.com</a><a href="tel:+33629589334">06 29 58 93 34</a></div></footer>
+<div class="barre" id="barre"><a class="btn plein" href="#recommander">Recommander un artisan</a></div>
+<script src="js/config.js"></script>
+<script src="js/icones.js"></script>
+<script src="js/calcul.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/parrainage.js"></script>
+</body>
+</html>

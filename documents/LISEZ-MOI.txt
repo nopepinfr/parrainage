@@ -1,0 +1,5 @@
+Déposez ici la vraie plaquette NoPépin destinée aux artisans, au format PDF, nommée exactement :
+
+    plaquette-nopepin.pdf
+
+Les boutons Consulter, Télécharger et Partager s'activent alors tout seuls sur le site.
